@@ -26,6 +26,6 @@ manifest:
     # via CONFIG_ZMK_COMPANION_DISPLAY.
     - name: zmk-companion
       remote: oscampo
-      revision: claude/zmk-companion-arch-perf-3gen3rn
+      revision: main
   self:
     path: config
