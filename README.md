@@ -93,11 +93,17 @@ the app can detect or fix. Always power both halves off and on together.
 number layer, a nav/function layer, and an empty layer reserved for your
 own use, no personal macros, combos, or custom hold-tap behaviors. It's a
 starting point, not a finished layout, edit it to match how you actually
-type. The easiest way is
-[nickcoutsos.github.io/keymap-editor](https://nickcoutsos.github.io/keymap-editor/),
-point it at your fork; edits there commit straight to `config/eyelash_corne.keymap`
-and GitHub Actions rebuilds automatically. You can also edit the file by
-hand, see [ZMK's keymap docs](https://zmk.dev/docs/keymaps) for the syntax.
+type. A graphical option is
+[nickcoutsos.github.io/keymap-editor](https://nickcoutsos.github.io/keymap-editor/)
+with its **Clipboard** source (paste the contents of `config/eyelash_corne.keymap`,
+edit, copy the result back into that file and commit; GitHub Actions rebuilds
+automatically) or, in Chromium-based browsers, its **File System** source
+(open a local clone of your fork and write the file directly, then commit and
+push yourself). Its **GitHub** source (which committed for you) is being
+discontinued by the editor's author, see
+[Discontinuing GitHub Integration](https://github.com/nickcoutsos/keymap-editor/wiki/Discontinuing-GitHub-Integration);
+don't rely on it. You can also edit the file by hand, see
+[ZMK's keymap docs](https://zmk.dev/docs/keymaps) for the syntax.
 
 **Jumping to a Canvas page on demand**: `adjust_layer` has a commented
 example showing how to bind spare keys to `Ctrl+Alt+Shift+Win+1` through
